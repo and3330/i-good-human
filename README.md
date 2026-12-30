@@ -49,4 +49,4 @@ git -C ~/.claude/skills/i-am-human pull
 ## 來源
 
 - 規則來自 AI 大學自己寫社群貼文、行銷文案、銷講時累積的檢查清單。
-- 架構參考 [Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw)（MIT，作者 Raymond Hou）。本 skill 為獨立改寫，文字與範例自寫，沒有複製對方檔案。
+
