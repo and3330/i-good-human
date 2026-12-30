@@ -29,7 +29,7 @@ AI 大學的去 AI skill。把繁體中文稿子裡的 AI 腔改掉，同時不�
 把整個 repo 放進個人 skill 資料夾，資料夾名稱用 `i-am-human`：
 
 ```bash
-git clone https://github.com/and3330/i-am-human.git ~/.claude/skills/i-am-human
+git clone https://github.com/and3330/i-good-human.git ~/.claude/skills/i-am-human
 ```
 
 之後更新：
